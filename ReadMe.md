@@ -7,3 +7,12 @@
 **Tools** 💻: Excel (pivot tables, VLOOKUP/XLOOKUP, data modeling) | Python | Databricks & PySpark | SQL | Figma | Visio | Monday.com | Microsoft Office Suite
 
 **Methods** 🧭: Data cleaning & validation | Data governance | Workflow mapping | UI prototyping
+
+### 📚 Projects
+Explore my projects and experience in my **[portfolio](https://github.com/Sstepleman/Portfolio)**.
+
+### 👋 Connect with Me
+- 📄 [Resume](https://sstepleman.github.io/Sarah_Stepleman_Resume.pdf)
+- 🌐 [Website](https://sstepleman.github.io)
+- 💼 [LinkedIn](https://www.linkedin.com/in/sarah-stepleman)
+- ✉️ [sarahstepleman55@gmail.com](mailto:sarahstepleman55@gmail.com)
