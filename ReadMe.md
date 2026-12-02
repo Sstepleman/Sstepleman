@@ -12,6 +12,6 @@
 Explore my projects and experience in my **[portfolio](https://github.com/Sstepleman/Portfolio)**.
 
 ### 👋 Connect with Me
-- 📄 [Resume](https://sstepleman.github.io/Sarah_Stepleman_Resume.pdf)
+- 📄 [Resume](https://sstepleman.github.io/Sarah_Stepleman_Resume.pdf?v=3)
 - 💼 [LinkedIn](https://www.linkedin.com/in/sarah-stepleman)
 - ✉️ [sarahstepleman55@gmail.com](mailto:sarahstepleman55@gmail.com)
